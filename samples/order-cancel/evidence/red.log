@@ -1,0 +1,17 @@
+test_paid_order_is_rejected_and_preserved (test_order.CancelOrderTest) ... FAIL
+test_pending_order_changes_to_cancelled (test_order.CancelOrderTest) ... ok
+test_retry_returns_success_without_changing_status (test_order.CancelOrderTest) ... ok
+
+======================================================================
+FAIL: test_paid_order_is_rejected_and_preserved (test_order.CancelOrderTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\ai-dev-project-init\samples\order-cancel\test_order.py", line 14, in test_paid_order_is_rejected_and_preserved
+    self.assertIs(order.cancel(), False)
+AssertionError: True is not False
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=1)
+exit=1

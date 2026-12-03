@@ -1,0 +1,9 @@
+test_paid_order_is_rejected_and_preserved (test_order.CancelOrderTest) ... ok
+test_pending_order_changes_to_cancelled (test_order.CancelOrderTest) ... ok
+test_retry_returns_success_without_changing_status (test_order.CancelOrderTest) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+exit=0
